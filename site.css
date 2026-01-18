@@ -1,0 +1,44 @@
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  align-items: center;
+}
+
+h1 {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 2rem;
+}
+
+h2 {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1.6rem;
+}
+
+.contents {
+  padding: 2rem;
+  align-items: center;
+}
+
+.contents p {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1.2em;
+  width: 30rem;
+}
+
+img {
+  width: 30rem;
+}
+
+footer {
+  margin-top: auto;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 1.2rem;
+  text-align: center;
+  background-color: black;
+  color: white;
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px;
+  padding: 20px;
+  width: 100vw;
+}
