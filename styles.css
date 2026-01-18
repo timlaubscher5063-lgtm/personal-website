@@ -1,3 +1,52 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+
+.top-bar {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1.5rem;
+  background-color: grey;
+  align-items: center;
+  color: white;
+  text-align: center;
+  gap: 0.5em;
+}
+
+.top-bar p {
+  padding-top: 20px;
+  font-size: 2rem;
+}
+
+.nav-links li {
+  font-size: 1.5rem;
+  list-style: none;
+  padding: 1.5rem;
+}
+.nav-links a {
+  color: white;
+  text-decoration: none;
+}
+
+.nav-links li:hover {
+  background-color: rgb(167, 166, 166);
+  cursor: pointer;
+}
+
 img {
   height: 250px;
+}
+/* Desktop */
+@media (min-width: 701px) {
+  .top-bar {
+    display: flex;
+    justify-content: flex-end;
+  }
+  .nav-links {
+    display: flex;
+  }
+}
+
+.top-bar p {
+  padding-top: 0;
 }
