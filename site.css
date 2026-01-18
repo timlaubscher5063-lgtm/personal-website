@@ -13,10 +13,12 @@ h1 {
 h2 {
   font-family: Arial, Helvetica, sans-serif;
   font-size: 1.6rem;
+  word-wrap: break-word;
+  text-wrap: balance;
 }
 
 .contents {
-  padding: 2rem;
+  padding: 1rem;
   align-items: center;
 }
 
@@ -41,4 +43,41 @@ footer {
   border-top-right-radius: 5px;
   padding: 20px;
   width: 100vw;
+}
+
+.contact {
+  display: flex;
+  flex-direction: column;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1.2em;
+  padding-top: 20px;
+  gap: 0.3em;
+}
+
+input,
+textarea {
+  font-size: 1.2em;
+  border-radius: 5px;
+}
+textarea {
+  height: 180px;
+  resize: vertical;
+}
+input[type="submit"] {
+  background-color: navy;
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+  cursor: pointer;
+  border-radius: 5px;
+  padding: 12px 20px;
+}
+
+input[type="submit"]:hover {
+  background-color: rgb(61, 61, 228);
+}
+
+.contact {
+  padding: 15px;
+  background-color: rgb(202, 202, 202);
+  border-radius: 5px;
 }

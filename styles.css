@@ -49,6 +49,8 @@ footer {
 
   h1 {
     width: 12em;
+    padding: 0;
+    align-content: center;
   }
 
   .profile {

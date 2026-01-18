@@ -46,6 +46,7 @@
 @media (min-width: 701px) {
   .top-bar {
     display: flex;
+    padding-left: 20px;
   }
   .nav-links {
     display: flex;
