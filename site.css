@@ -1,0 +1,101 @@
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  align-items: center;
+}
+
+h1 {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 2rem;
+}
+
+h2 {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1.6rem;
+  word-wrap: break-word;
+  text-wrap: balance;
+}
+
+.contents {
+  padding: 1rem;
+  align-items: center;
+}
+
+.contents p {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1.2em;
+  width: 30rem;
+}
+
+img {
+  width: 30rem;
+}
+
+footer {
+  margin-top: auto;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 1.2rem;
+  text-align: center;
+  background-color: black;
+  color: white;
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px;
+  padding: 20px;
+  align-self: stretch;
+}
+
+.contact {
+  display: flex;
+  flex-direction: column;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1.2em;
+  padding-top: 20px;
+  gap: 0.3em;
+}
+
+input,
+textarea {
+  font-size: 1.2em;
+  border-radius: 5px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+textarea {
+  height: 180px;
+  resize: vertical;
+}
+input[type="submit"] {
+  background-color: navy;
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+  cursor: pointer;
+  border-radius: 5px;
+  padding: 12px 20px;
+  width: 150px;
+}
+
+input[type="submit"]:hover {
+  background-color: rgb(61, 61, 228);
+}
+
+.contact {
+  padding: 15px;
+  background-color: rgb(202, 202, 202);
+  border-radius: 5px;
+}
+
+@media (min-width: 701px) {
+  body {
+    align-items: stretch;
+  }
+  main {
+    align-self: center;
+  }
+
+  .content-container {
+    width: 40%;
+  }
+  .contact {
+    min-width: 500px;
+  }
+}
